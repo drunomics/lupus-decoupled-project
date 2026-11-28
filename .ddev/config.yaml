@@ -1,7 +1,7 @@
 name: lupus-decoupled
 type: drupal
 docroot: web
-php_version: "8.3"
+php_version: "8.4"
 webserver_type: nginx-fpm
 xdebug_enabled: true
 additional_hostnames:
@@ -9,7 +9,7 @@ additional_hostnames:
 additional_fqdns: []
 database:
     type: mariadb
-    version: "10.6"
+    version: "11.8"
 hooks:
     post-start:
         - exec: |
