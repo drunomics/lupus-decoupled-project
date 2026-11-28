@@ -46,7 +46,10 @@ fi
 # Needs the frontend URL and preview provider from above.
 if ddev drush pm:list --status=enabled --field=name | grep -qx canvas_extjs; then
   echo "Registering Canvas components from the frontend..."
-  ddev drush canvas:extjs-auto-register -y
+  ddev drush canvas:extjs-auto-register -y || {
+    echo "Frontend not reachable yet. Once it is up, run: ddev drush canvas:extjs-auto-register -y"
+    exit 1
+  }
 fi
 
 echo ""
