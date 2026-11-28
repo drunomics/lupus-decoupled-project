@@ -5,7 +5,7 @@
 A project template for [Lupus Decoupled](https://lupus-decoupled.org) that makes it easy to run backend and frontend together using [ddev](https://ddev.com/) + [devcontainers](https://containers.dev/).
 
 **Stack:**
-- Backend: Drupal 11 + [Lupus Decoupled](https://lupus-decoupled.org)
+- Backend: Drupal 11.4 + [Lupus Decoupled](https://lupus-decoupled.org) + [Drupal Canvas](https://www.drupal.org/project/canvas), PHP 8.4, MariaDB 11.8
 - Frontend: Configurable ([Nuxt](https://github.com/drunomics/lupus-decoupled-nuxt-starter)/Next/... - runs via pm2 in the ddev web container)
 - Development: ddev + Docker
 
@@ -17,19 +17,26 @@ Click the badge above to launch a full development environment in your browser. 
 
 ### Local Setup with ddev
 
-Requirements: [ddev v1.23+](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/)
+Requirements: [ddev v1.25+](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/)
 
 ```bash
+# Starts Drupal, clones the Nuxt frontend into ./frontend and runs it.
 ddev start
+# Installs Drupal with the Lupus Decoupled + Canvas recipes and
+# registers the frontend's Canvas components.
 ddev site-install
 
-# Login and get started
+# Login (admin / lupus123) and get started
 ddev launch /user/login
 ```
 
 **Default URLs:**
-- Frontend: https://lupus-nuxt.ddev.site
-- Backend: https://lupus-decoupled.ddev.site
+- Frontend: http://lupus-nuxt.ddev.site
+- Backend: http://lupus-decoupled.ddev.site
+
+The frontend's front page shows "Access denied" until you set one at
+`/admin/config/system/site-information`. Next steps: [first steps
+guide](https://lupus-decoupled.org/get-started/first-steps).
 
 ## Configuration
 

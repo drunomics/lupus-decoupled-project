@@ -1,7 +1,7 @@
 # Lupus Decoupled Project - Usage Guide
 
 Get started by following the first-steps guide:
-https://lupus-decoupled.org/guide/first-steps
+https://lupus-decoupled.org/get-started/first-steps
 
 ## Common Commands
 
