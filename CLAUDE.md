@@ -15,8 +15,7 @@ ddev status
 
 # Start/manage DDEV environment
 ddev start
-ddev composer install
-ddev drush site-install -y ../recipes/lupus_decoupled_recipe/standard
+ddev site-install
 # Note: Admin password is set to 'lupus123' by the install script
 ddev launch /user/login
 
@@ -68,10 +67,10 @@ ddev exec ./vendor/bin/phpcs
 
 ## Development Environment
 
-- **Frontend URL**: https://lupus-nuxt.ddev.site
-- **Backend URL**: https://lupus-decoupled.ddev.site
+- **Frontend URL**: http://lupus-nuxt.ddev.site
+- **Backend URL**: http://lupus-decoupled.ddev.site
 - **Container-first**: DDEV required for consistent development
-- **Cloud ready**: GitHub Codespaces and Gitpod support
+- **Cloud ready**: GitHub Codespaces support
 
 ## Configuration Files
 
